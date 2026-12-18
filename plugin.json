@@ -1,0 +1,17 @@
+{
+  "name": "vn-soan-bien-ban-hanh-chinh-phap-ly",
+  "displayName": "Soạn thảo Biên bản Làm việc, Biên bản Họp và Biên bản Bàn giao Chuẩn Thể thức Nhà nước",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/vn-soan-bien-ban-hanh-chinh-phap-ly",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Soạn thảo Biên bản Làm việc, Biên bản Họp và Biên bản Bàn giao Chuẩn Thể thức Nhà nước - Biên bản họp, biên bản làm việc với cơ quan quản lý | AI Skill Hành chính NĐ 30/2020",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill vn-soan-bien-ban-hanh-chinh-phap-ly cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho vn-soan-bien-ban-hanh-chinh-phap-ly"
+  ]
+}
